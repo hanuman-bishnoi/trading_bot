@@ -1,0 +1,43 @@
+2026-03-06 22:20:39 | INFO     | trading_bot | setup_logging:34 | Logging initialized. Log file: logs\trading_bot_20260306_222039.log
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:86 | Validating order parameters...
+2026-03-06 22:20:39 | INFO     | trading_bot | validate_order:103 | Validating order parameters...
+2026-03-06 22:20:39 | DEBUG    | trading_bot | validate_symbol:49 | Symbol validated: BTCUSDT
+2026-03-06 22:20:39 | DEBUG    | trading_bot | validate_side:57 | Side validated: SELL
+2026-03-06 22:20:39 | DEBUG    | trading_bot | validate_order_type:70 | Order type validated: LIMIT
+2026-03-06 22:20:39 | DEBUG    | trading_bot | validate_quantity:84 | Quantity validated: 0.002
+2026-03-06 22:20:39 | DEBUG    | trading_bot | validate_price:98 | Price validated: 95000
+2026-03-06 22:20:39 | INFO     | trading_bot | validate_order:119 | Order parameters validated successfully
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:97 | Connecting to Binance Futures Testnet...
+2026-03-06 22:20:39 | DEBUG    | trading_bot | __init__:41 | Binance client initialized. Base URL: https://testnet.binancefuture.com
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:30 | ============================================================
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:31 | ORDER REQUEST SUMMARY
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:32 | ============================================================
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:33 |   Symbol:     BTCUSDT
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:34 |   Side:       SELL
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:35 |   Type:       LIMIT
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:36 |   Quantity:   0.002
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:38 |   Price:      95000
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:41 | ============================================================
+2026-03-06 22:20:39 | INFO     | trading_bot | place_order:105 | Placing LIMIT SELL order: 0.002 BTCUSDT @ 95000
+2026-03-06 22:20:39 | DEBUG    | trading_bot | _make_request:55 | API Request: POST /fapi/v1/order
+2026-03-06 22:20:39 | DEBUG    | trading_bot | _make_request:56 | Parameters: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.002', 'timeInForce': 'GTC', 'price': '95000', 'timestamp': 1772815839556, 'signature': '5c481d965d0d65bd6bd1ac4dde3cec54b92faab6ab2cbd5322d4a515f9785716'}
+2026-03-06 22:20:39 | DEBUG    | trading_bot | _make_request:68 | Response Status: 200
+2026-03-06 22:20:39 | DEBUG    | trading_bot | _make_request:70 | Response Body: {'orderId': 12660302863, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'KK6ikBiWeRnpUJbkC1VmLu', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772815840543}
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:88 | 
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:89 | ============================================================
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:90 | ORDER RESPONSE DETAILS
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:91 | ============================================================
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:92 |   Order ID:      12660302863
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:93 |   Status:        NEW
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:94 |   Symbol:        BTCUSDT
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:95 |   Side:          SELL
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:96 |   Type:          LIMIT
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:97 |   Quantity:      0.002
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:98 |   Executed Qty:  0.000
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:100 |   Price:         95000.00
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:102 |   Avg Price:     0.00
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:104 |   Stop Price:    0.00
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:105 | ============================================================
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:106 | SUCCESS: Order placed successfully!
+2026-03-06 22:20:39 | INFO     | trading_bot | _log_success:107 | ============================================================
+2026-03-06 22:20:39 | DEBUG    | trading_bot | close:119 | HTTP client closed

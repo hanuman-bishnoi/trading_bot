@@ -1,0 +1,41 @@
+2026-03-06 22:07:22 | INFO     | trading_bot | setup_logging:65 | Logging initialized. Log file: logs\trading_bot_20260306_220722.log
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:168 | Validating order parameters...
+2026-03-06 22:07:22 | INFO     | trading_bot | validate_order:234 | Validating order parameters...
+2026-03-06 22:07:22 | DEBUG    | trading_bot | validate_symbol:83 | Symbol validated: BTCUSDT
+2026-03-06 22:07:22 | DEBUG    | trading_bot | validate_side:106 | Side validated: BUY
+2026-03-06 22:07:22 | DEBUG    | trading_bot | validate_order_type:137 | Order type validated: MARKET
+2026-03-06 22:07:22 | DEBUG    | trading_bot | validate_quantity:175 | Quantity validated: 0.002
+2026-03-06 22:07:22 | INFO     | trading_bot | validate_order:261 | Order parameters validated successfully
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:196 | Connecting to Binance Futures Testnet...
+2026-03-06 22:07:22 | DEBUG    | trading_bot | __init__:76 | Binance client initialized. Base URL: https://testnet.binancefuture.com
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:59 | ============================================================
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:60 | ORDER REQUEST SUMMARY
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:61 | ============================================================
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:62 |   Symbol:     BTCUSDT
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:63 |   Side:       BUY
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:64 |   Type:       MARKET
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:65 |   Quantity:   0.002
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:70 | ============================================================
+2026-03-06 22:07:22 | INFO     | trading_bot | place_order:264 | Placing MARKET BUY order: 0.002 BTCUSDT
+2026-03-06 22:07:22 | DEBUG    | trading_bot | _make_request:133 | API Request: POST /fapi/v1/order
+2026-03-06 22:07:22 | DEBUG    | trading_bot | _make_request:134 | Parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'timestamp': 1772815042869}
+2026-03-06 22:07:23 | DEBUG    | trading_bot | _make_request:146 | Response Status: 200
+2026-03-06 22:07:23 | DEBUG    | trading_bot | _make_request:154 | Response Body: {'orderId': 12660102465, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'YABi0B13n5AyYycWcyjjEA', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772815044011}
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:156 | 
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:157 | ============================================================
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:158 | ORDER RESPONSE DETAILS
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:159 | ============================================================
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:160 |   Order ID:      12660102465
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:161 |   Status:        NEW
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:162 |   Symbol:        BTCUSDT
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:163 |   Side:          BUY
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:164 |   Type:          MARKET
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:165 |   Quantity:      0.002
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:166 |   Executed Qty:  0.000
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:168 |   Price:         0.00
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:170 |   Avg Price:     0.00
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:172 |   Stop Price:    0.00
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:173 | ============================================================
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:174 | SUCCESS: Order placed successfully!
+2026-03-06 22:07:23 | INFO     | trading_bot | _log_success:175 | ============================================================
+2026-03-06 22:07:23 | DEBUG    | trading_bot | close:329 | HTTP client closed
